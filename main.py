@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "Regression: heat now stays past 2 a.m.; your bedroom has been reclassified as a sauna with a bed in it."
+LINE = "Known issue: hurricanes still deploy at full strength without a canary release; coastal towns are the test environment."
 
 out = Path("/output/entry.txt")
 out.parent.mkdir(parents=True, exist_ok=True)
